@@ -1,3 +1,5 @@
 Welcome to The Sacred Plant wiki!
 
-https://github.com/the-leverage-model/tsp-floating-optin
+## Custom Code
+
+[Floating Optin Box](https://github.com/the-leverage-model/the-sacred-plant/wiki/Floating-Optin-Box)
