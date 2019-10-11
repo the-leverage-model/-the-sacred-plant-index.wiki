@@ -1,1 +1,1 @@
-The code for this custom optin setup is here: 
+The code for this custom optin setup is here: https://github.com/the-leverage-model/tsp-floating-optin
