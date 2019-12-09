@@ -18,7 +18,7 @@ There are also ~135 lines of CSS in the database, in the WordPress Customizer. *
 
 Elementor, while not nearly as heavy or clumsy as Divi, has not been without problems on TSP's sites.
 
-We have noticed that when a site has had more than a couple of hundred pages built with Elementor, with page version history turned on, especially with pages that are very long and resource-heavy (many images, etc.), the site will begin to slow dramatically. This seems to be due either to a database bloating issue, or to a caching bug that causes all versions of a page's history to be loaded into memory on page load.
+We have found that when a site has had more than a couple of hundred pages built with Elementor, with page version history turned on, especially with pages that are very long and resource-heavy (many images, etc.), the site will begin to slow dramatically. This is due to [[a couple of different issues|two.thesacredplant.com#Performance]] that compound to cause extremely long page load times.
 
 [[David Favor|Hosting]] has implemented a workaround to resolve the issue, and has raised it to the Elementor dev team to be permanently fixed.
 
